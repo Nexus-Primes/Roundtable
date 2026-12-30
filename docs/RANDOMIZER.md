@@ -11,7 +11,7 @@ The Item & Enemy Randomizer generates randomized game files, then you play them 
 - The game starts **through me3 with your other mods and DLLs**, using the files your seed made.
 - A one-click fix that makes sure the **right files are loaded** for your seed.
 
-![The mod's Overview: the randomizer is listed under Setup steps, set to ask each time, with a Run now button](images/g-rando-step.png)
+![The mod's About tab: the randomizer is listed under Setup steps, set to ask each time, with a Run now button](images/g-rando-step.png)
 
 *The randomizer is added as a Setup step by itself. "Ask me each time" is the default; "Run now" runs it without pressing PLAY.*
 
@@ -20,7 +20,7 @@ The Item & Enemy Randomizer generates randomized game files, then you play them 
 ## 1. Install it
 
 1. Download the randomizer from its Nexus page and install it from **Install a mod** (or unpack it into your Mods folder).
-2. Open the mod in Roundtable. On its **Overview** tab, **Setup steps** adds **Item & Enemy Randomizer** by itself (it recognises `EldenRingRandomizer.exe`). It is set to **ask each time**.
+2. Open the mod in Roundtable. On its **About** tab, **Setup steps** adds **Item & Enemy Randomizer** by itself (it recognises `EldenRingRandomizer.exe`). It is set to **ask each time**.
 
 ## 2. Play with a new seed
 
@@ -41,7 +41,7 @@ The Item & Enemy Randomizer generates randomized game files, then you play them 
 
 Press **PLAY** and choose **Skip this time**. Nothing is regenerated; the files from your last run are loaded again.
 
-Want it to run every time, or never ask? Change the step's setting on the mod's Overview (*Ask me each time / Run before every launch / Only when I click Run*).
+Want it to run every time, or never ask? Change the step's setting on the mod's **About** tab (*Ask me each time / Run before every launch / Only when I click Run*).
 
 ## 4. Make sure your seed is what loads (Fix problems)
 
@@ -69,7 +69,7 @@ You do **not** have to add them in the randomizer's own **Add dll mod** list. Th
 
 ## Good to know
 
-- **Where it opens.** The randomizer is shown inside Roundtable only when Windows' display scaling is 100%; otherwise (or if you switch it off in *Settings → Show the Item & Enemy Randomizer inside Roundtable*) it opens in its own window and PLAY waits for you to close it, exactly as before.
+- **Where it opens.** The randomizer is shown inside Roundtable only when Windows' display scaling is 100%; otherwise (or if you switch it off in *Settings → Mods and safety → Show the Item & Enemy Randomizer inside Roundtable*) it opens in its own window and PLAY waits for you to close it, exactly as before.
 - **Back** on the page returns to the mod and leaves the randomizer running. Closing Roundtable asks first if the randomizer is still open.
 - **The randomizer's own look** (its tabs, sliders, buttons) is drawn by the randomizer and can't be restyled by Roundtable.
 - **Spoiler logs** are written by the randomizer into its `spoiler_logs` folder.
