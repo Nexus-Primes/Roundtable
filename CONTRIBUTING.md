@@ -5,7 +5,7 @@ Thank you for wanting to help. Roundtable is a small project with one maintainer
 ## The most useful things
 
 1. **Tell us what broke.** Open an issue with the [bug form](https://github.com/Nexus-Primes/Roundtable/issues/new/choose). The three things that make it fixable: the Roundtable version (bottom right of the window),
-   the mod and its version, and what you expected against what happened. In Roundtable, **Report a problem...** (in the sidebar's menu) writes a short text for you to paste; it hides your Windows user name and never includes your Nexus key.
+   the mod and its version, and what you expected against what happened. In Roundtable, **Report a problem** (on the Tools page) writes a short text for you to paste; it hides your Windows user name and never includes your Nexus key.
 2. **Correct or add what Roundtable knows about a mod.** That knowledge lives in the signed feed: [`feed/recipes.src.json`](feed/recipes.src.json). Open a pull request that edits it, or open an issue with the details.
 3. **Test a real mod on a real PC.** Roundtable's own tests use made-up mods. A result from a clean Windows with a real Nexus download is worth more than most code. See
    [docs/TESTING.md](docs/TESTING.md) for the steps and what to write down.
