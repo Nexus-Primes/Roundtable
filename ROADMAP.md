@@ -4,7 +4,7 @@ What is being worked on, in what order. These are plans, not promises; the order
 
 ## Now
 
-- **Stable and Beta channels.** *Settings > Online > Release channel*: Stable by default; Beta gets each version about a week earlier. (0.103)
+- **Stable and Beta channels.** *Settings > Updates > Release channel*: Stable by default; Beta gets each version about a week earlier. (0.103)
 - **One program file.** `ER Mod Manager.exe` is gone; shortcuts that used it are repointed. (0.103)
 - **Restore points** (0.104): one button that remembers your mods, profiles, settings, DLL presets and saves, and a restore that shows what changes first. Automatic points before risky changes.
 - **Playthroughs** (0.105): one character's mods, load order, DLL switches, Seamless password and save, switched in one step. Starting one from a collection or a friend's setup comes with collections.
