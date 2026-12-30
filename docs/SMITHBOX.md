@@ -2,67 +2,59 @@
 
 [Back to the main page](../README.md)
 
-[Smithbox](https://github.com/vawser/Smithbox) is a modding tool for FromSoftware games (params, maps, text, models and more). Roundtable installs it, opens it **with a project for your mod already made**, and, if you switch that on, shows it **on a page inside the manager** (very experimental).
+[Smithbox](https://github.com/vawser/Smithbox) edits game files (params, maps, text, models and more). Roundtable installs it and opens it with a project for your mod ready.
 
 **What you get**
 
-- **Install Smithbox from inside Roundtable** (from its own GitHub page), with update checks.
-- **Open in Smithbox (project ready)**: from a mod's page, Roundtable makes the Smithbox project for that mod and starts Smithbox.
-- Smithbox **on a page of Roundtable's own**, once you switch that on (*Back to Add-ons*, *Open in its own window* and *Close Smithbox* at the top).
+- Install and update Smithbox from Roundtable.
+- **Open in Smithbox (project ready)...** on a mod's **More** menu.
+- If you switch it on, Smithbox inside Roundtable (very experimental).
 
-![The Get a tool window: modding tools with Install buttons](images/p-toolcatalog.png)
+![The Programs tab: modding tools with Install buttons](images/p-programs.png)
 
 ---
 
 ## 1. Install it
 
-1. Open **Add-ons → Programs** and press **Install...** next to **Smithbox**.
-2. Press **Install from GitHub**. Roundtable downloads the newest release, unpacks it into a `Tools` folder next to your Mods folder, finds the program and adds it to your programs. Nothing is run.
-3. Roundtable looks at the tool again when you press **Check for updates** and offers **Update...** when there is a newer one (the old copy is kept as `.previous`).
+1. On **Add-ons → Programs**, press **Install...** next to **Smithbox**.
+2. Press **Install from GitHub** and confirm. Roundtable downloads the newest release and unpacks it into a `Tools` folder next to your Mods folder. Nothing is run.
+3. **Check for updates** offers **Update...** when there is a newer version. The old copy is kept as `.previous`.
 
-Already have Smithbox? Use **Add a program you have...** and choose it.
+Already have it? Press **Add a program you have...**. The **More** menu entry in section 2 appears only for a copy installed from the list.
 
 ## 2. Open it on a mod, project ready
 
 ![A mod's More menu with Open in Smithbox (project ready)](images/g-smithbox-menu.png)
 
-1. Open the mod's page, press **More**, then **Open in Smithbox (project ready)...** (shown when Smithbox is installed from the tool list and the game is one Smithbox supports).
-2. If the mod has more than one folder of game files, you pick which. If there is no Smithbox project for it yet, Roundtable asks first, because it **adds one small file** to Smithbox's folder (delete that file to remove the project). The project points at the mod's game files and the game's folder.
-3. Smithbox starts. **Pick the project in its list.**
+1. On the mod's page, press **More**, then **Open in Smithbox (project ready)...**.
+2. Pick the folder if the mod has several. If there is no project yet, press **Set up and open**: Roundtable adds one project file to Smithbox (delete it to remove the project).
+3. In Smithbox, pick the project in its list.
 
-## 3. Open it on its own (from Programs)
+## 3. Open it on its own
 
-**Add-ons → Programs**, then **Open** on Smithbox's line. It runs from its own folder. This is also how you open it for anything that isn't a particular mod.
+On **Add-ons → Programs**, press **Open** on Smithbox's line.
 
 ## 4. Smithbox inside Roundtable
 
-Smithbox opens in its own window. Switch on **Settings → Mods and safety → Show Smithbox inside Roundtable (very experimental)** and it opens on a page of Roundtable's own instead. There:
+Smithbox opens in its own window unless you switch on **Settings → Mods and safety → Show Smithbox inside Roundtable (very experimental)**. It then opens on a page of Roundtable, if Windows display scaling is 100%.
 
-- **Open in its own window** hands the window back to the desktop at any time; nothing you have open in it is lost.
-- **Close Smithbox** asks first - anything you haven't saved in Smithbox is lost when it closes. Closing Roundtable asks too.
-- It keeps running if you go to another page.
-- The page is only used at **Windows display scaling of 100%**; otherwise Smithbox opens in its own window.
+- **Back to Add-ons** leaves it running.
+- **Open in its own window** moves it back to the desktop.
+- **Close Smithbox** asks first, because unsaved work is lost. Closing Roundtable asks too.
 
-![Smithbox drawn on a page inside Roundtable, with its Back, Open in its own window and Close Smithbox buttons above it](images/g-smithbox-inside.png)
+**Limits.** Smithbox draws with the graphics card, so inside Roundtable it may look wrong or ignore the keyboard. In testing, the mouse worked but text boxes did not take typing. If that happens, press **Open in its own window**, or switch the setting off.
 
-**Limits, honestly:** Smithbox draws with your graphics card (OpenGL), which is why this is marked *very experimental*.
+## 5. Other tools
 
-- **The mouse works** (menus, windows and tabs respond).
-- **Typing may not.** In testing, text boxes (for example the preferences search box) did not take typed letters when Smithbox was inside Roundtable. If keys do nothing, press **Open in its own window** and use Smithbox there, or switch the setting off so it always opens separately.
-- Pictures can flicker or look wrong on some graphics drivers; the same remedy applies.
-
-## 5. Other tools that work the same way
-
-**Nuxe** and **Yapped Rune Bear SE** (and Yapped for Dark Souls III) open on a page of Roundtable in the same way (*Settings → Mods and safety → Show Nuxe and Yapped inside Roundtable*, on by default). **WitchyBND** is not shown inside Roundtable; it has its own window: on a mod's **More** menu, **Unpack or repack with WitchyBND...** runs it on copies of your files and shows what it made before anything goes into the mod.
+**Nuxe** and **Yapped** (the Rune Bear SE and Dark Souls III versions) also open inside Roundtable; the setting **Show Nuxe and Yapped inside Roundtable (experimental)** is on by default. **WitchyBND** does not. Once installed from the list, use **Unpack or repack with WitchyBND...** on a mod's **More** menu. It works on copies and shows what it made before anything goes into the mod.
 
 ## If something goes wrong
 
-- **A tool shows a ".NET must be installed" message** (Nuxe did on one PC): install the .NET runtime it names from Microsoft and try again.
-- **Nothing happens when you press Open in Smithbox:** make sure Smithbox was installed from the tool list (**Add-ons → Programs** shows it).
-- **It opens in its own window:** that is what it does unless you switch **Show Smithbox inside Roundtable** on, and even then only at 100% display scaling. That is fine.
+- **A tool says .NET must be installed:** install the .NET runtime it names, from Microsoft.
+- **No Smithbox entry on the More menu:** install Smithbox from the list, and check that Smithbox supports the game you are on.
 
 ## What was and wasn't tested
 
-Tested: installing it, the project file, Smithbox drawn inside Roundtable (menus, windows and tabs respond to the mouse), and the hand-back to its own window. **Not tested:** typing in Smithbox inside Roundtable (it did not work in my tests), and display scaling above 100%.
+These checks are from before 0.107.0. Tested: installing Smithbox, the project file, Smithbox inside Roundtable with the mouse, and moving it back to its own window. Typing in it inside Roundtable did not work. **Not tested:** display scaling above 100%.
 
 [Back to the main page](../README.md) · [Convergence](CONVERGENCE.md) · [Randomizer](RANDOMIZER.md) · [Save editor](SAVE-EDITOR.md)
