@@ -67,7 +67,7 @@ Nothing pins by itself: a pin is a statement that a maintainer opened the releas
 
 ## Release channels
 
-A release is **Stable** or **Beta**. Beta is a GitHub *pre-release*: copies set to the Beta channel (Settings > Online) are offered it, everyone else only the "latest" stable release.
+A release is **Stable** or **Beta**. Beta is a GitHub *pre-release*: copies set to the Beta channel (Settings > Updates) are offered it, everyone else only the "latest" stable release.
 The channel is only a choice of *which* release is offered; trust comes from the signature on the zip, which is checked for both exactly the same way.
 
 ```
