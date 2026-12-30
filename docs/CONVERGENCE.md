@@ -22,7 +22,7 @@ Convergence is an overhaul that **installs, updates and repairs itself through i
 
 1. Get Convergence from its Nexus page (mod 3419) and use **its launcher** to install it. Use the **current (3.x)** version.
 2. Let the launcher finish. It puts the mod in a folder inside your Mods folder (for example `Mods\The Convergence\ConvergenceER`).
-3. Open Roundtable and, if it didn't notice by itself, choose **Tools → Mods → Rescan Mods folder**.
+3. Open Roundtable and, if it didn't notice by itself, choose **Tools → Rescan Mods folder**.
 
 **Make sure it is the 3.x version.** Roundtable lists a mod's DLLs and offers *Add DLL preset* through the mod's `.me3` profile files, which 3.x has (in its `me3` folder). Old 2.x versions (their downloader from 2023) use ModEngine2 and have no `.me3` profile: the mod's *Components* tab stays empty and there is no preset button. If your folder holds a `modengine2_launcher.exe` and a `config_eldenring.toml`, it is the old kind; reinstall the current version with the launcher.
 
@@ -32,7 +32,7 @@ Convergence is an overhaul that **installs, updates and repairs itself through i
 
 Roundtable needs to know where `ConvergenceLauncher.exe` is.
 
-- On the mod's **Overview** tab, **Setup steps** shows a suggestion when it finds the launcher in the mod's folder, your **Downloads** or **Desktop**, or the folder your Mods folder sits in. Press **Use it to launch**.
+- On the mod's **About** tab, **Setup steps** shows a suggestion when it finds the launcher in the mod's folder, your **Downloads** or **Desktop**, or the folder your Mods folder sits in. Press **Use it to launch**.
 - Or press **Add a launcher...** and choose `ConvergenceLauncher.exe`. **Keep that file name:** Roundtable recognises the launcher by it.
 
 Adding it puts three entries in the mod's **Play list**:
@@ -50,7 +50,7 @@ The two quick entries start the launcher the usual way (it only shows a small st
 Press **PLAY**. The launcher's window appears on a page in Roundtable with *Back*, *Open in its own window* and *Close launcher* at the top. Use its buttons to update or repair, then its own **Launch**.
 
 - The page keeps running if you go to another page; closing the launcher here does **not** close the game.
-- If your display scaling isn't 100%, or you switched the option off (*Settings → Show a mod's own launcher (Convergence's) inside Roundtable*), the launcher opens in its own window as before.
+- If your display scaling isn't 100%, or you switched the option off (*Settings → Mods and safety → Show a mod's own launcher (Convergence's) inside Roundtable*), the launcher opens in its own window as before.
 - Pick another entry from the Play list any time; Roundtable remembers your choice.
 - Before the game starts, Roundtable asks once about moving ReShade and mod-loader files aside ("A clean game folder"). Nothing is deleted.
 
@@ -60,7 +60,7 @@ Convergence's profiles accept extra DLLs, so your saved DLL preset can be added 
 
 1. Open the mod, then the **Components** tab (or **Add DLL preset**).
 2. The first time, Roundtable explains what it does and asks **Allow it for this mod**. That is remembered.
-3. Pick a preset. Its DLLs go in an `extra dll mods` folder **beside** the mod and are listed in its profiles. A backup of each profile is kept, and **Tools → Backups and undo → Undo last add-on install** reverses it.
+3. Pick a preset. Its DLLs go in an `extra dll mods` folder **beside** the mod and are listed in its profiles. A backup of each profile is kept, and **Tools → Undo last add-on install** reverses it.
 
 **Good to know**
 
@@ -77,11 +77,11 @@ Convergence has its own co-op profile (`convergence - seamless`), but Seamless i
 2. Press it. It copies **exactly what Seamless needs** from the newest Seamless on your PC - `ersc.dll`, `ersc_settings.ini` and the `locale` folder - into the `SeamlessCoop` folder where the profile looks for it. No profile is written.
 3. Enter a **session password** (Seamless refuses to start without one; friends need the same). It is pre-filled if your Seamless copy has one.
 4. The **save ending** is worked out from the mod: Convergence plays solo on `ER0000.cnv`, so its co-op saves use `cnv.co2`. They never mix with your normal co-op saves.
-5. **Tools → Undo last Seamless Co-op add** reverses it.
+5. **Undo last add**, under *Mods with Seamless Co-op* on the Elden Ring page's **Seamless Co-op** card, reverses it.
 
 ![The Add Seamless Co-op window with the save ending and the session password filled in](images/g-conv-addseamless.png)
 
-Use **Play with friends** on the mod's page for the checklist and invite, as for any other mod.
+Use **Friends → Ready to play?** on the mod's page for the checklist and invite, as for any other mod.
 
 ## 6. Your saves
 
