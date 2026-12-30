@@ -2,13 +2,13 @@
 
 [Back to the main page](../README.md)
 
-[Smithbox](https://github.com/vawser/Smithbox) is a modding tool for FromSoftware games (params, maps, text, models and more). Roundtable installs it, opens it **with a project for your mod already made**, and can show it **on a page inside the manager**.
+[Smithbox](https://github.com/vawser/Smithbox) is a modding tool for FromSoftware games (params, maps, text, models and more). Roundtable installs it, opens it **with a project for your mod already made**, and, if you switch that on, shows it **on a page inside the manager** (very experimental).
 
 **What you get**
 
 - **Install Smithbox from inside Roundtable** (from its own GitHub page), with update checks.
 - **Open in Smithbox (project ready)**: from a mod's page, Roundtable makes the Smithbox project for that mod and starts Smithbox.
-- Smithbox **on a page of Roundtable's own** (*Back to Overview*, *Open in its own window* and *Close Smithbox* at the top).
+- Smithbox **on a page of Roundtable's own**, once you switch that on (*Back to Add-ons*, *Open in its own window* and *Close Smithbox* at the top).
 
 ![The Get a tool window: modding tools with Install buttons](images/p-toolcatalog.png)
 
@@ -16,11 +16,11 @@
 
 ## 1. Install it
 
-1. Open **Tools → Mods → My tools**, choose **Add a tool...** and **Get a known tool (Nexus / GitHub)...**.
-2. Press **Install from GitHub** next to **Smithbox**. Roundtable downloads the newest release, unpacks it into a `Tools` folder next to your Mods folder, finds the program and adds it to **My tools**. Nothing is run.
+1. Open **Add-ons → Programs** and press **Install...** next to **Smithbox**.
+2. Press **Install from GitHub**. Roundtable downloads the newest release, unpacks it into a `Tools` folder next to your Mods folder, finds the program and adds it to your programs. Nothing is run.
 3. Roundtable looks at the tool again when you press **Check for updates** and offers **Update...** when there is a newer one (the old copy is kept as `.previous`).
 
-Already have Smithbox? Use **I already have the program** and choose it.
+Already have Smithbox? Use **Add a program you have...** and choose it.
 
 ## 2. Open it on a mod, project ready
 
@@ -30,21 +30,20 @@ Already have Smithbox? Use **I already have the program** and choose it.
 2. If the mod has more than one folder of game files, you pick which. If there is no Smithbox project for it yet, Roundtable asks first, because it **adds one small file** to Smithbox's folder (delete that file to remove the project). The project points at the mod's game files and the game's folder.
 3. Smithbox starts. **Pick the project in its list.**
 
-## 3. Open it on its own (from My tools)
+## 3. Open it on its own (from Programs)
 
-**Tools → Mods → My tools**, choose Smithbox and open it. It runs from its own folder. This is also how you open it for anything that isn't a particular mod.
+**Add-ons → Programs**, then **Open** on Smithbox's line. It runs from its own folder. This is also how you open it for anything that isn't a particular mod.
 
 ## 4. Smithbox inside Roundtable
 
-By default, Smithbox opens on a page of Roundtable's own instead of a separate window.
+Smithbox opens in its own window. Switch on **Settings → Mods and safety → Show Smithbox inside Roundtable (very experimental)** and it opens on a page of Roundtable's own instead. There:
 
 - **Open in its own window** hands the window back to the desktop at any time; nothing you have open in it is lost.
 - **Close Smithbox** asks first - anything you haven't saved in Smithbox is lost when it closes. Closing Roundtable asks too.
 - It keeps running if you go to another page.
-- Only used at **Windows display scaling of 100%**; otherwise it opens in its own window.
-- Turn it off in **Settings → Show Smithbox inside Roundtable (very experimental)**.
+- The page is only used at **Windows display scaling of 100%**; otherwise Smithbox opens in its own window.
 
-![Smithbox drawn on a page inside Roundtable, with Back to Overview, Open in its own window and Close Smithbox above it](images/g-smithbox-inside.png)
+![Smithbox drawn on a page inside Roundtable, with its Back, Open in its own window and Close Smithbox buttons above it](images/g-smithbox-inside.png)
 
 **Limits, honestly:** Smithbox draws with your graphics card (OpenGL), which is why this is marked *very experimental*.
 
@@ -54,13 +53,13 @@ By default, Smithbox opens on a page of Roundtable's own instead of a separate w
 
 ## 5. Other tools that work the same way
 
-**Nuxe** and **Yapped Rune Bear SE** (and Yapped for Dark Souls III) open on a page of Roundtable in the same way (*Settings → Show Nuxe and Yapped inside Roundtable*, on by default). **WitchyBND** is not shown inside Roundtable; it has its own window: on a mod's **More** menu, **Unpack or repack with WitchyBND...** runs it on copies of your files and shows what it made before anything goes into the mod.
+**Nuxe** and **Yapped Rune Bear SE** (and Yapped for Dark Souls III) open on a page of Roundtable in the same way (*Settings → Mods and safety → Show Nuxe and Yapped inside Roundtable*, on by default). **WitchyBND** is not shown inside Roundtable; it has its own window: on a mod's **More** menu, **Unpack or repack with WitchyBND...** runs it on copies of your files and shows what it made before anything goes into the mod.
 
 ## If something goes wrong
 
 - **A tool shows a ".NET must be installed" message** (Nuxe did on one PC): install the .NET runtime it names from Microsoft and try again.
-- **Nothing happens when you press Open in Smithbox:** make sure Smithbox was installed from the tool list (My tools shows it).
-- **It opens in its own window:** your display scaling isn't 100%, or the Settings option is off. That is fine.
+- **Nothing happens when you press Open in Smithbox:** make sure Smithbox was installed from the tool list (**Add-ons → Programs** shows it).
+- **It opens in its own window:** that is what it does unless you switch **Show Smithbox inside Roundtable** on, and even then only at 100% display scaling. That is fine.
 
 ## What was and wasn't tested
 
