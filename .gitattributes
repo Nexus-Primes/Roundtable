@@ -1,0 +1,2 @@
+# Signature files are not code: keep them out of the repository's language bar.
+*.sig linguist-detectable=false
