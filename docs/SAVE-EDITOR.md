@@ -2,33 +2,33 @@
 
 [Back to the main page](../README.md)
 
-Roundtable looks after your saves (backups, copies, restores) and works with a **save editor** for the things only an editor can change. It also has its **own tools for your 15 appearance presets** and for reading what is in a save, with no second program.
+Roundtable looks after your saves (backups, copies, restores) and works with a **save editor** for the things only an editor can change. It also has its **own tools for your 15 looks presets** and for reading what is in a save, with no second program.
 
-> **Credit.** The save editor and the save-reading code come from **[Hapfel's Elden Ring Save Manager](https://github.com/Hapfel1/er-save-manager)** ("Elden Ring Save Manager" on Nexus), used with Hapfel's permission. Roundtable reads saves with a small part of his code, unchanged and with his licence. **His editor program is not part of Roundtable** - you download it separately (below). The community appearance looks come from his [er-character-presets](https://github.com/Hapfel1/er-character-presets) library (MIT).
+> **Credit.** The save editor and the save-reading code come from **[Hapfel's Elden Ring Save Manager](https://github.com/Hapfel1/er-save-manager)** ("Elden Ring Save Manager" on Nexus), used with Hapfel's permission. Roundtable reads saves with a small part of his code, unchanged and with his licence. **His editor program is not part of Roundtable** - you download it separately (below). The community looks come from his [er-character-presets](https://github.com/Hapfel1/er-character-presets) library (MIT).
 
 **What you get**
 
 - **Open save editor**: backs your saves up first, then opens the editor - inside Roundtable or on its own.
-- **Appearance presets**: your 15 mirror presets with their pictures, which you can copy, edit, import, export and delete, and **take the pictures from the game** in one click.
+- **Looks presets**: your 15 mirror presets with their pictures, which you can copy, edit, import, export and delete, and **take the pictures from the game** in one click.
 - **Community presets**: about 125 looks other players shared, to browse and put into a slot.
 - **Inspect saves**: every character with its level, stats and anything wrong, read-only.
 - Safety around all of it: a copy is tried first, only the bytes of the one thing you changed may differ, and every save is backed up before a real file is replaced.
 
-![The Characters page, Appearance and editing tab: choose or get a save editor, open it, and the save tools underneath](images/g-save-editing.png)
+![The Characters page, Looks and editing tab: choose or get a save editor, open it, and the save tools underneath](images/g-save-editing.png)
 
 ---
 
 ## 1. Get the editor
 
-On **Characters → Appearance and editing**:
+On **Characters → Looks and editing**:
 
-- **Get a save editor...** opens the tool list, where Hapfel's *Elden Ring Save Manager* can be installed from Nexus or GitHub into your **My tools** list (it is not bundled).
+- **Get a save editor...** opens the tool list, where Hapfel's *Elden Ring Save Manager* can be installed from Nexus or GitHub; it then shows under **Add-ons → Programs** (it is not bundled).
 - **Choose editor...** points Roundtable at a save editor you already have.
 
 ## 2. Use the editor
 
 1. **Close Elden Ring** and play **offline** (editing saves online risks a ban).
-2. On **Characters → Appearance and editing**, press **Open save editor**.
+2. On **Characters → Looks and editing**, press **Open save editor**.
 3. Roundtable first **backs up your saves**, then opens the editor. If display scaling is 100%, it appears **on a page inside Roundtable** with *Back to Characters*, *Open in its own window* and *Close editor* at the top.
 4. Make your changes **and save them in the editor**. Anything you haven't saved there is lost when it closes.
 5. Press **Close editor** (or the editor's own close button).
@@ -37,12 +37,12 @@ Good to know:
 
 - The editor **keeps running** if you go to another page. Roundtable won't start the game from its Play buttons while it is open (the game and the editor would both write your save).
 - Closing Roundtable asks first if the editor is still open.
-- Something wrong afterwards? **Characters → Backups → Restore** puts a backup back (what is there now is backed up first).
-- If the editor can't be shown inside Roundtable (display scaling above 100%, or you switched *Settings → Show the save editor inside Roundtable* off), it opens in its own window as before.
+- Something wrong afterwards? **Characters → Save backups → Restore...** puts a backup back (what is there now is backed up first).
+- If the editor can't be shown inside Roundtable (display scaling above 100%, or you switched *Settings → Mods and safety → Show the save editor inside Roundtable* off), it opens in its own window as before.
 
-## 3. Your 15 appearance presets
+## 3. Your 15 looks presets
 
-On **Characters → Appearance and editing**, press **Appearance presets...**. The list shows each preset's body, face, hair and age, its colours as swatches, and a **picture** of the look. The buttons work on the selected preset:
+On **Characters → Looks and editing**, press **Looks presets...**. The list shows each preset's body, face, hair and age, its colours as swatches, and a **picture** of the look. The buttons work on the selected preset:
 
 | Button | What it does |
 |---|---|
@@ -92,7 +92,7 @@ Reports whether the save is readable and lists its characters and presets. The e
 ## If something goes wrong
 
 - *"Hapfel's er-save-manager source isn't set up"*: the save-reading code could not be found; choose its folder in the window that appears, or download Hapfel's editor with **Get a save editor...**.
-- A preset looks wrong after editing: restore a backup from **Characters → Backups**.
+- A preset looks wrong after editing: restore a backup from **Characters → Save backups**.
 - **Close Elden Ring first** for anything that changes a save.
 
 ## What was and wasn't tested
