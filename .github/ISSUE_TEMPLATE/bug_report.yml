@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time. The more you can tell me, the faster this gets fixed.
-        **Quickest way:** on the mod's page press **Check last launch**, then **Copy report**, and paste the text below. Personal paths are removed from it.
+        **Quickest way:** on the mod's page press **Check last launch**, then **Copy launch report**, and paste the text below. Personal paths are removed from it.
   - type: textarea
     id: what-happened
     attributes:
@@ -38,7 +38,7 @@ body:
     id: report
     attributes:
       label: Report text
-      description: Paste the text from "Copy report" here.
+      description: Paste the text from "Copy launch report" here.
       render: text
   - type: checkboxes
     id: checks
