@@ -15,8 +15,8 @@ Do them in this order, for one mod. Write down `pass`, `fail` or `n/a` (and why)
 | 4. Reinstall | On the mod's page: **More > Reinstall (a fresh copy)...** with *Fully fresh* ticked | Your old copy is in *Retired > Reinstalled*; the mod is as step 1 left it |
 | 5. Undo the reinstall | **More > Undo last reinstall** | The old copy is back exactly as it was |
 | 6. Launch | Start the mod from Roundtable | The game reaches the title screen |
-| 7. Uninstall | Remove the mod | It is moved to *Retired*; nothing is deleted |
-| 8. Restore | Put it back from *Retired* | It starts again |
+| 7. Uninstall | On the mod's page: **More > Delete...** | It is moved to *Retired > Deleted mods*; nothing is erased |
+| 8. Restore | **Deleted mods** on the Tools page: put it back | It starts again |
 
 ## What to write down
 
