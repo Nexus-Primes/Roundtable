@@ -9,6 +9,7 @@ Most of these are on the **Tools** or **Add-ons** page or on a mod's page. **Ctr
 - Search Nexus Mods with pictures and descriptions, or install a `.zip` or a folder (`.7z`, `.rar` and self-extracting `.exe` files need 7-Zip); drag a mod onto the window. A plain installer `.exe` runs only if you say so.
 - Installing one mod shows a preview first, and any mod can be removed again. Common profile mistakes are fixed as it installs.
 - DLL-only mods become **add-ons** attached to the mods you play.
+- A step-by-step setup for the Clever's x McKenyu x Gamma merge on The Convergence (you download its files yourself).
 - **Nexus download buttons** send files here, free accounts included. **Link my mods to Nexus** matches the mods you track on Nexus to the ones you have.
 - One-time setup steps a mod needs (an install script, a zip for the game folder) are offered, never run by themselves.
 - Merge modpacks get a guided, resumable install of the mods they are built from.
@@ -75,6 +76,8 @@ Most of these are on the **Tools** or **Add-ons** page or on a mod's page. **Ctr
 
 - **ReShade presets** (Elden Ring): previews on pictures of the game, **Use this preset** with undo, and adding presets from a file, zip or folder.
 - **DLL add-ons** with updates.
+- **DLL folder:** keeps a copy of every DLL your mods load, and checks Nexus or GitHub for newer ones.
+- **ReShade:** install it from reshade.me, and update it with a way back.
 - **Programs:** Smithbox, WitchyBND, Nuxe, Yapped Rune Bear SE and Elden Ring Save File Manager, installed from Nexus or GitHub, or add your own. Smithbox can open with your mod's project ready ([guide](SMITHBOX.md)); WitchyBND unpacks and repacks on copies.
 - Some programs can be shown inside Roundtable (experimental, at 100% Windows display scaling only).
 
