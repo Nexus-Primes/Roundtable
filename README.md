@@ -51,8 +51,8 @@ On a mod's page, **Friends** checks that you're ready and writes the invite. **C
 
 ## Add-ons: ReShade, DLLs and programs
 
-- **ReShade presets:** see each preset on pictures of the game before you use it, switch with one button, and undo. ReShade works offline or with Seamless Co-op only. Roundtable doesn't install it (get it from [reshade.me](https://reshade.me)).
-- **DLL add-ons:** the DLL mods you use, with update checks and reusable DLL presets.
+- **ReShade presets:** see each preset on pictures of the game before you use it, switch with one button, and undo. ReShade works offline or with Seamless Co-op only. You can install and update ReShade itself from **Add-ons > Programs** (downloaded from [reshade.me](https://reshade.me)).
+- **DLL add-ons:** the DLL mods you use, with update checks and reusable DLL presets. A DLL folder keeps a copy of each one, so you can still check it after deleting its mod.
 - **Programs:** me3, Smithbox, WitchyBND and other modding tools, installed and updated from one list.
 
 ![The ReShade tab: a preset shown on a picture of the game](docs/images/p-reshade.png)
